@@ -1,0 +1,14 @@
+/Users/macbook/Documents/CS/Bai2/bin/Debug/net10.0/Bai2
+/Users/macbook/Documents/CS/Bai2/bin/Debug/net10.0/Bai2.deps.json
+/Users/macbook/Documents/CS/Bai2/bin/Debug/net10.0/Bai2.runtimeconfig.json
+/Users/macbook/Documents/CS/Bai2/bin/Debug/net10.0/Bai2.dll
+/Users/macbook/Documents/CS/Bai2/bin/Debug/net10.0/Bai2.pdb
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.AssemblyInfoInputs.cache
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.AssemblyInfo.cs
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.csproj.CoreCompileInputs.cache
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.dll
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/refint/Bai2.dll
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.pdb
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/Bai2.genruntimeconfig.cache
+/Users/macbook/Documents/CS/Bai2/obj/Debug/net10.0/ref/Bai2.dll
